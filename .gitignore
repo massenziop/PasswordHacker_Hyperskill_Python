@@ -6,3 +6,5 @@ Password Hacker with Python/*
 
 **/__pycache__/
 *.py[cod]
+
+**/task/test/tests.py
