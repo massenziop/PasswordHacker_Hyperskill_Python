@@ -23,8 +23,8 @@ def run_server():
 
                 print(f"Received {request}")
 
-                if request == "goodPass":
-                    conn.send("Connection Success!".encode())
+                if request == "qWeRTy":
+                    conn.send("Connection success!".encode())
                 else:
                     conn.send("Wrong password!".encode())
 
